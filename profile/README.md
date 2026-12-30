@@ -45,4 +45,5 @@ Lexmount provides the infrastructure layer for that workflow:
 - Cloud service: [browser.lexmount.com](https://browser.lexmount.com/en)
 - Website: [lexmount.com](https://lexmount.com)
 - Moli: [github.com/lexmount/moli](https://github.com/lexmount/moli)
-- Leaderboard: [webstone.lexmount.io](https://webstone.lexmount.io/)
+- Browser-Use Leaderboard: [webstone.lexmount.io](https://webstone.lexmount.io/)
+- Computer-Use Leaderboard: [livestage.lexmount.io](https://livestage.lexmount.io/)
